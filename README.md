@@ -1,3 +1,10 @@
+> [!WARNING]
+> This is a legacy third-party fork. It handles Notion credentials and content,
+> but the current maintenance, mobile-store availability, dependencies, and
+> linked installation instructions have not been verified in this fork. Use a
+> dedicated least-privilege Notion integration, test with non-sensitive data,
+> and review the upstream project before running the server or mobile builds.
+
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
@@ -76,7 +83,7 @@
 
 The idea is to have extensions for your mind on the browser, and app on android and Ios, allowing you to add whatever you find on the web in your "Mind". Also, adding image and article tagging capabilities thanks to AI, so you can simply search on your "Mind" for what you remember.
 
-Right now, there's a working Python Local Server, that receives all the data from the extension and the app, and publishes it to your fully customizable and searchable database in Notion. So it is 100% open source and fully private!
+Right now, there's a working Python Local Server, that receives all the data from the extension and the app, and publishes it to your fully customizable and searchable database in Notion. The source is open, but privacy still depends on your Notion workspace, configured AI services, hosting, logs, and deployment settings.
 
 Maybe we can say it is an Open Source Alternative to [Raindrop](https://raindrop.io/) and [Microsoft Edge Collections](https://support.microsoft.com/en-us/microsoft-edge/organize-your-ideas-with-collections-in-microsoft-edge-60fd7bba-6cfd-00b9-3787-b197231b507e), but much cooler with Community driven opinion and AI Capabilities, and a repo maintainer with lot of imagination (yes my brain goes at 150% speed)!
 
